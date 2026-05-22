@@ -6,7 +6,7 @@ public class Funcionario {
     double calcularSalario() {
         return horasTrabalhadas * valorHora;
     }
-
+  
     public static void main(String[] args) {
         Funcionario f = new Funcionario();
         f.nome = "Davi";
